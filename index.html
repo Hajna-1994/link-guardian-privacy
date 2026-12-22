@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Privacy Policy | Link Guardian Chrome Extension</title>
+  <title>Privacy Policy | Link Guardian Browser Extension</title>
   <meta name="description" content="Link Guardian does not collect, store on any server, sell or share personal data. Read how the broken-link checker handles page data.">
   <meta name="robots" content="index, follow">
   <style>
@@ -38,7 +38,7 @@
     </section>
 
     <h2>What Link Guardian does</h2>
-    <p>Link Guardian is a Chrome extension that finds broken links on a webpage. When you start a scan (the <em>Scan page</em> button or its keyboard shortcut), it reads the links and file addresses (images, scripts, stylesheets) on the current page, requests each address to see its HTTP status, and shows which are broken, redirected or external, along with basic link-quality issues such as links with no text. You can also right-click a single link to check just that one, or crawl a whole website: you enter a start address, and Link Guardian reads that site's robots.txt and sitemap, fetches its pages and checks the links on them. You can export the results as a CSV or JSON file to your own computer.</p>
+    <p>Link Guardian is a browser extension for Chrome and Firefox that finds broken links on a webpage. When you start a scan (the <em>Scan page</em> button or its keyboard shortcut), it reads the links and file addresses (images, scripts, stylesheets) on the current page, requests each address to see its HTTP status, and shows which are broken, redirected or external, along with basic link-quality issues such as links with no text. You can also right-click a single link to check just that one, or crawl a whole website: you enter a start address, and Link Guardian reads that site's robots.txt and sitemap, fetches its pages and checks the links on them. You can export the results as a CSV or JSON file to your own computer.</p>
 
     <h2>Data the extension handles</h2>
     <table>
@@ -59,7 +59,7 @@
         <tr>
           <td>Your settings (which links to check, timeout, links checked at once, excluded addresses)</td>
           <td>To remember your choices</td>
-          <td>Chrome's extension settings storage. If Chrome Sync is on, Chrome syncs it between your own devices.</td>
+          <td>Your browser's extension settings storage. If you use browser sync (Chrome Sync or Firefox Sync), your browser may sync it between your own devices. We never receive it.</td>
         </tr>
         <tr>
           <td>Exported reports</td>
@@ -80,18 +80,19 @@
       <li>We do not sell, rent or share data with anyone.</li>
       <li>We do not use data for any purpose other than the link check you asked for, and never to determine creditworthiness or for lending.</li>
     </ul>
-    <p>The use of information received through Chrome APIs complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy, including the Limited Use requirements</a>.</p>
+    <p><strong>Chrome:</strong> the use of information received through Chrome APIs complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy, including the Limited Use requirements</a>.</p>
+    <p><strong>Firefox:</strong> Link Guardian follows <a href="https://extensionworkshop.com/documentation/publish/add-on-policies/">Mozilla's Add-on Policies</a> and declares in its manifest that it collects no data.</p>
 
     <h2>Permissions explained</h2>
     <ul>
-      <li><code>Access to all sites</code> (<code>&lt;all_urls&gt;</code>): links can point to any website, so the extension needs to request any address and read its status. It is also used to read links on the page you scan.</li>
+      <li><code>Access to all sites</code> (<code>&lt;all_urls&gt;</code>): links can point to any website, so the extension needs to request any address and read its status. It is also used to read links on the page you scan. In Firefox this appears as "Access your data for all websites"; you can turn it off in the add-on's Permissions tab, but scans and crawls can't run without it.</li>
       <li><code>scripting</code>: reads the links on the current page, outlines problem links when you click <em>Highlight</em>, and shows the result card after a right-click check.</li>
       <li><code>contextMenus</code>: adds "Check this link with Link Guardian" to the right-click menu.</li>
       <li><code>storage</code>: keeps the current tab's results and your settings, as described above.</li>
     </ul>
 
     <h2>Removing your data</h2>
-    <p>Closing the tab deletes its scan results. Removing the extension from Chrome deletes all of its stored data and settings.</p>
+    <p>Closing the tab deletes its scan results. Removing the extension from your browser deletes all of its stored data and settings.</p>
 
     <h2>Children</h2>
     <p>Link Guardian is a general-purpose web tool and does not knowingly collect information from anyone, including children.</p>
