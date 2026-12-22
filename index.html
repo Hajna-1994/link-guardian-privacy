@@ -38,7 +38,7 @@
     </section>
 
     <h2>What Link Guardian does</h2>
-    <p>Link Guardian is a Chrome extension that finds broken links on a webpage. When you click <em>Scan page</em>, it reads the links on the current page, requests each linked address to see its HTTP status, and shows which links are broken, redirected or external. You can export the results as a CSV or JSON file to your own computer.</p>
+    <p>Link Guardian is a Chrome extension that finds broken links on a webpage. When you start a scan (the <em>Scan page</em> button or its keyboard shortcut), it reads the links and file addresses (images, scripts, stylesheets) on the current page, requests each address to see its HTTP status, and shows which are broken, redirected or external, along with basic link-quality issues such as links with no text. You can also right-click a single link to check just that one, or crawl a whole website: you enter a start address, and Link Guardian reads that site's robots.txt and sitemap, fetches its pages and checks the links on them. You can export the results as a CSV or JSON file to your own computer.</p>
 
     <h2>Data the extension handles</h2>
     <table>
@@ -47,9 +47,9 @@
       </thead>
       <tbody>
         <tr>
-          <td>Links on the page you scan (addresses and link text) and the page's address and title</td>
+          <td>Links and file addresses on the page you scan (with link text and link attributes such as <code>rel</code>) and the page's address and title</td>
           <td>To check each link and show the report</td>
-          <td>In your browser's temporary extension storage for that tab. Deleted when you close the tab or the browser.</td>
+          <td>In your browser's temporary extension storage for that tab, or, for a site crawl, only in the crawl tab's memory. Deleted when you close the tab or the browser.</td>
         </tr>
         <tr>
           <td>Each link's HTTP status, final address after redirects and response time</td>
@@ -57,8 +57,8 @@
           <td>Same as above</td>
         </tr>
         <tr>
-          <td>Your "Check external links" setting</td>
-          <td>To remember your choice</td>
+          <td>Your settings (which links to check, timeout, links checked at once, excluded addresses)</td>
+          <td>To remember your choices</td>
           <td>Chrome's extension settings storage. If Chrome Sync is on, Chrome syncs it between your own devices.</td>
         </tr>
         <tr>
@@ -68,10 +68,10 @@
         </tr>
       </tbody>
     </table>
-    <p>Link Guardian does not collect your name, email address, browsing history, location, keystrokes, form contents or any other personal information. It reads a page only when you start a scan or click <em>Highlight</em>.</p>
+    <p>Link Guardian does not collect your name, email address, browsing history, location, keystrokes, form contents or any other personal information. It reads a page only when you start a scan or crawl, click <em>Highlight</em> or check a link from the right-click menu.</p>
 
     <h2>Requests to the links being checked</h2>
-    <p>To check a link, your browser sends a normal web request to that link's address, just as if you had opened it. The website that receives the request can see what any website sees on a visit, such as your IP address and browser type. For links on the same site as the page you are scanning, your browser's existing cookies for that site are included, so pages that need you to be signed in are checked correctly. Cookies are never sent to other (external) sites. Link Guardian does not read, store or transmit cookie values.</p>
+    <p>To check a link, your browser sends a normal web request to that link's address, just as if you had opened it. The website that receives the request can see what any website sees on a visit, such as your IP address and browser type. For links on the same site as the page you are scanning, your browser's existing cookies for that site are included, so pages that need you to be signed in are checked correctly. Cookies are never sent to other (external) sites, and a site crawl sends no cookies at all: it fetches pages as a logged-out visitor. Link Guardian does not read, store or transmit cookie values.</p>
 
     <h2>What we do not do</h2>
     <ul>
@@ -85,7 +85,8 @@
     <h2>Permissions explained</h2>
     <ul>
       <li><code>Access to all sites</code> (<code>&lt;all_urls&gt;</code>): links can point to any website, so the extension needs to request any address and read its status. It is also used to read links on the page you scan.</li>
-      <li><code>scripting</code>: reads the links on the current page and outlines problem links when you click <em>Highlight</em>.</li>
+      <li><code>scripting</code>: reads the links on the current page, outlines problem links when you click <em>Highlight</em>, and shows the result card after a right-click check.</li>
+      <li><code>contextMenus</code>: adds "Check this link with Link Guardian" to the right-click menu.</li>
       <li><code>storage</code>: keeps the current tab's results and your settings, as described above.</li>
     </ul>
 
