@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy | Link Guardian Chrome Extension</title>
+  <meta name="description" content="Link Guardian does not collect, store on any server, sell or share personal data. Read how the broken-link checker handles page data.">
+  <meta name="robots" content="index, follow">
+  <style>
+    :root { --text: #1c2230; --muted: #5b6475; --brand: #0f766e; --border: #e2e5ea; --bg: #fff; --surface: #f6f7f9; }
+    @media (prefers-color-scheme: dark) {
+      :root { --text: #e8eaee; --muted: #a3acbb; --brand: #2bb3a5; --border: #2e333d; --bg: #15181e; --surface: #1e222a; }
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.65 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+    h1 { font-size: 1.9rem; line-height: 1.2; margin: 0 0 4px; }
+    h2 { font-size: 1.2rem; margin: 2em 0 .4em; }
+    p, li { margin: 0 0 .8em; }
+    ul { padding-left: 1.3em; }
+    a { color: var(--brand); }
+    .meta { color: var(--muted); margin-bottom: 1.6em; }
+    .summary { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--brand); border-radius: 8px; padding: 14px 18px; }
+    .summary p:last-child { margin: 0; }
+    table { width: 100%; border-collapse: collapse; font-size: .95rem; }
+    th, td { text-align: left; vertical-align: top; padding: 8px 10px; border-bottom: 1px solid var(--border); }
+    th { font-weight: 600; }
+    code { font-size: .9em; background: var(--surface); padding: 1px 5px; border-radius: 4px; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Link Guardian Privacy Policy</h1>
+    <p class="meta">Effective date: 22 December 2026 · Publisher: Acodez IT Solutions</p>
+
+    <section class="summary" aria-label="Summary">
+      <p><strong>In short:</strong> Link Guardian checks links on the page you choose to scan, and it does that work inside your own browser. It does not collect personal data, has no account or analytics, and sends nothing to us or to any third party.</p>
+    </section>
+
+    <h2>What Link Guardian does</h2>
+    <p>Link Guardian is a Chrome extension that finds broken links on a webpage. When you click <em>Scan page</em>, it reads the links on the current page, requests each linked address to see its HTTP status, and shows which links are broken, redirected or external. You can export the results as a CSV or JSON file to your own computer.</p>
+
+    <h2>Data the extension handles</h2>
+    <table>
+      <thead>
+        <tr><th scope="col">Data</th><th scope="col">Why</th><th scope="col">Where it stays</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Links on the page you scan (addresses and link text) and the page's address and title</td>
+          <td>To check each link and show the report</td>
+          <td>In your browser's temporary extension storage for that tab. Deleted when you close the tab or the browser.</td>
+        </tr>
+        <tr>
+          <td>Each link's HTTP status, final address after redirects and response time</td>
+          <td>To classify links as OK, redirect, broken or needing review</td>
+          <td>Same as above</td>
+        </tr>
+        <tr>
+          <td>Your "Check external links" setting</td>
+          <td>To remember your choice</td>
+          <td>Chrome's extension settings storage. If Chrome Sync is on, Chrome syncs it between your own devices.</td>
+        </tr>
+        <tr>
+          <td>Exported reports</td>
+          <td>Created only when you click CSV or JSON</td>
+          <td>Saved to your computer like any download. We never receive them.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>Link Guardian does not collect your name, email address, browsing history, location, keystrokes, form contents or any other personal information. It reads a page only when you start a scan or click <em>Highlight</em>.</p>
+
+    <h2>Requests to the links being checked</h2>
+    <p>To check a link, your browser sends a normal web request to that link's address, just as if you had opened it. The website that receives the request can see what any website sees on a visit, such as your IP address and browser type. For links on the same site as the page you are scanning, your browser's existing cookies for that site are included, so pages that need you to be signed in are checked correctly. Cookies are never sent to other (external) sites. Link Guardian does not read, store or transmit cookie values.</p>
+
+    <h2>What we do not do</h2>
+    <ul>
+      <li>We do not run any server that receives data from the extension.</li>
+      <li>We do not use analytics, tracking, advertising or remote code.</li>
+      <li>We do not sell, rent or share data with anyone.</li>
+      <li>We do not use data for any purpose other than the link check you asked for, and never to determine creditworthiness or for lending.</li>
+    </ul>
+    <p>The use of information received through Chrome APIs complies with the <a href="https://developer.chrome.com/docs/webstore/program-policies/limited-use">Chrome Web Store User Data Policy, including the Limited Use requirements</a>.</p>
+
+    <h2>Permissions explained</h2>
+    <ul>
+      <li><code>Access to all sites</code> (<code>&lt;all_urls&gt;</code>): links can point to any website, so the extension needs to request any address and read its status. It is also used to read links on the page you scan.</li>
+      <li><code>scripting</code>: reads the links on the current page and outlines problem links when you click <em>Highlight</em>.</li>
+      <li><code>storage</code>: keeps the current tab's results and your settings, as described above.</li>
+    </ul>
+
+    <h2>Removing your data</h2>
+    <p>Closing the tab deletes its scan results. Removing the extension from Chrome deletes all of its stored data and settings.</p>
+
+    <h2>Children</h2>
+    <p>Link Guardian is a general-purpose web tool and does not knowingly collect information from anyone, including children.</p>
+
+    <h2>Changes to this policy</h2>
+    <p>If this policy changes, we will update this page and the effective date above. If a future version handles data differently, we will describe it here before releasing that version.</p>
+
+    <h2>Contact</h2>
+    <p>Questions about this policy: <a href="mailto:hajnahaju21@gmail.com">hajnahaju21@gmail.com</a></p>
+  </main>
+</body>
+</html>
